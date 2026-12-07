@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# Prod_Allie_Solution_Images_Gemini_Open_ai
-Svg image generation  in batch pipeline 
-=======
 # Batch inline images (Gemini + OpenAI)
 
 Production runner that adds **inline diagrams** to servable bot solutions and publishes them on the Allen CDN.
@@ -66,4 +62,3 @@ Copy `.env.example` as a checklist. On the Allen host the filled file is `~/Alli
 | [docs/reference/WAVE_COMMANDS.md](docs/reference/WAVE_COMMANDS.md) | Longer operator notes |
 | [docs/reference/WAVES_PRODUCTS.md](docs/reference/WAVES_PRODUCTS.md) | Product → folder → subjects |
 | [docs/PRODUCTION.md](docs/PRODUCTION.md) | Disk hygiene |
->>>>>>> ecf7c8c (Add the production batch inline image runner for Gemini and OpenAI.)
