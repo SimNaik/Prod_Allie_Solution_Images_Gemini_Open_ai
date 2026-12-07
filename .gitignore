@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+
+# secrets (keep the template)
+.env
+.env.*
+!.env.example
+
+# runtime
+logs/*
+!logs/.gitkeep
+
+# wave / campaign artifacts (large; lives on disk + GCS + S3)
+waves/
+Waves_*/
+waves_*/
+waves_QA/
+waves_trial_pre_medical_bio/
+
+*.parquet
+*.parquet.bak.*
+working.csv
+lmm_preview.html
+*_wave_sanity.csv
+batch_jobs/
+images/
+
+# test output
+tests/last_run.txt
+tests/results/
